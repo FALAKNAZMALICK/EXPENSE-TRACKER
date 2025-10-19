@@ -1,0 +1,135 @@
+:root {
+  --text-light: #2c2c2c;
+  --text-dark: #f0f0f0;
+  --card-light: #ffffffcc;
+  --card-dark: #1f1f1fcc;
+  --accent: #4caf50;
+  --accent-dark: #81c784;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5); /* Light mode gradient */
+  color: var(--text-light);
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  transition: background 0.4s ease, color 0.4s ease;
+  min-height: 100vh;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* Dark mode gradient */
+  color: var(--text-dark);
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background: var(--card-light);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  transition: background 0.3s ease;
+}
+
+body.dark .container {
+  background: var(--card-dark);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+#toggle-theme {
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: inherit;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+input, select, button {
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1 1 100%;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+#summary {
+  margin-bottom: 20px;
+}
+
+#summary h2 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+#category-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.category-card {
+  background: #e8f5e9;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.95em;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fefefe;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body.dark li {
+  background: #333;
+}
+
+li button {
+  background: none;
+  border: none;
+  font-size: 1em;
+  color: crimson;
+  cursor: pointer;
+}
